@@ -29,16 +29,42 @@
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b007_sonarsquid.mp4"
  },
  {
+  "name": "daisy",
+  "dur": 8.1667,
+  "params": {
+   "form": true,
+   "calf": true
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b008_daisy.mp4"
+ },
+ {
   "name": "swtitle",
   "dur": 5.5667,
   "params": {},
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b009_swtitle.mp4"
  },
  {
+  "name": "cutaway",
+  "dur": 3.5333,
+  "params": {},
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b011_cutaway.mp4"
+ },
+ {
   "name": "swsize",
   "dur": 12.8333,
   "params": {},
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b012_swsize.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 9.2,
+  "params": {
+   "kick": "A NEWBORN CALF",
+   "big": "~4 M \u00b7 ~1 TONNE",
+   "small": "nursed for years",
+   "size": 110
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b013_card.mp4"
  },
  {
   "name": "jaw",
@@ -51,6 +77,14 @@
   "dur": 12.1,
   "params": {},
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b015_cutaway.mp4"
+ },
+ {
+  "name": "depth",
+  "dur": 5.3667,
+  "params": {
+   "v": 17
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b017_depth.mp4"
  },
  {
   "name": "cutaway",
@@ -149,10 +183,33 @@
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b040_mobydick.mp4"
  },
  {
+  "name": "families",
+  "dur": 6.1333,
+  "params": {},
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b042_families.mp4"
+ },
+ {
   "name": "babysit",
   "dur": 12.0,
   "params": {},
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b045_babysit.mp4"
+ },
+ {
+  "name": "babysit",
+  "dur": 9.0,
+  "params": {
+   "v": 47
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b047_babysit.mp4"
+ },
+ {
+  "name": "daisy",
+  "dur": 10.0,
+  "params": {
+   "calf": true,
+   "v": 49
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b049_daisy.mp4"
  },
  {
   "name": "families",
@@ -285,6 +342,16 @@
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b069_headorca.mp4"
  },
  {
+  "name": "daisy",
+  "dur": 10.0333,
+  "params": {
+   "below": true,
+   "orcas": 3,
+   "kick": "A BULL JOINS?"
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b070_daisy.mp4"
+ },
+ {
   "name": "turnaway",
   "dur": 6.1667,
   "params": {},
@@ -301,6 +368,30 @@
   "dur": 9.3333,
   "params": {},
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b075_cloud.mp4"
+ },
+ {
+  "name": "finsring",
+  "dur": 8.7333,
+  "params": {
+   "away": true
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b076_finsring.mp4"
+ },
+ {
+  "name": "daisy",
+  "dur": 9.9667,
+  "params": {
+   "kick": "STRENGTH IN NUMBERS"
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b077_daisy.mp4"
+ },
+ {
+  "name": "sonarwide",
+  "dur": 5.7,
+  "params": {
+   "family": true
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b078_sonarwide.mp4"
  },
  {
   "name": "codas",
@@ -425,6 +516,14 @@
   "dur": 7.9667,
   "params": {},
   "out": "/home/user/lead/projects/spermwhale/graphics/out/b101_abyss.mp4"
+ },
+ {
+  "name": "babysit",
+  "dur": 10.7,
+  "params": {
+   "v": 102
+  },
+  "out": "/home/user/lead/projects/spermwhale/graphics/out/b102_babysit.mp4"
  },
  {
   "name": "endcard",

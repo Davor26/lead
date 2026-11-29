@@ -177,22 +177,14 @@
   "black": 30,
   "shots": [
    {
-    "src": "PH:noaa_p07.jpg",
+    "src": "G:daisy",
     "in": 0,
     "frames": 245,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       0.82
-      ],
-      [
-       0.5,
-       0.5,
-       0.98
-      ]
-     ]
+     "p": {
+      "form": true,
+      "calf": true
+     }
     }
    }
   ],
@@ -242,22 +234,11 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p08.jpg",
+    "src": "G:cutaway",
     "in": 0,
     "frames": 106,
     "fx": {
-     "kb": [
-      [
-       0.38,
-       0.5,
-       0.86
-      ],
-      [
-       0.62,
-       0.5,
-       0.86
-      ]
-     ]
+     "p": {}
     }
    }
   ],
@@ -283,22 +264,16 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p05.jpg",
+    "src": "G:card",
     "in": 0,
     "frames": 276,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       1.0
-      ],
-      [
-       0.5,
-       0.48,
-       0.84
-      ]
-     ]
+     "p": {
+      "kick": "A NEWBORN CALF",
+      "big": "~4 M \u00b7 ~1 TONNE",
+      "small": "nursed for years",
+      "size": 110
+     }
     }
    }
   ],
@@ -353,32 +328,23 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p02.jpg",
-    "in": 0,
-    "frames": 162,
-    "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       1.0
-      ],
-      [
-       0.5,
-       0.48,
-       0.84
-      ]
-     ]
-    }
-   },
-   {
     "src": "mk_9668",
     "in": 5.0,
-    "frames": 161,
+    "frames": 162,
     "fx": {
      "grade": "night"
     },
-    "src_len": 5.367
+    "src_len": 5.4
+   },
+   {
+    "src": "G:depth",
+    "in": 0,
+    "frames": 161,
+    "fx": {
+     "p": {
+      "v": 17
+     }
+    }
    }
   ],
   "overlay": null
@@ -600,12 +566,12 @@
       [
        0.5,
        0.5,
-       1.0
+       0.82
       ],
       [
        0.5,
-       0.48,
-       0.84
+       0.5,
+       0.98
       ]
      ]
     }
@@ -820,23 +786,10 @@
   "black": 60,
   "shots": [
    {
-    "src": "PH:noaa_p07.jpg",
+    "src": "G:families",
     "in": 0,
     "frames": 184,
-    "fx": {
-     "kb": [
-      [
-       0.38,
-       0.5,
-       0.86
-      ],
-      [
-       0.62,
-       0.5,
-       0.86
-      ]
-     ]
-    }
+    "fx": {}
    }
   ],
   "overlay": null
@@ -911,7 +864,7 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p05.jpg",
+    "src": "PH:noaa_p10.png",
     "in": 0,
     "frames": 324,
     "fx": {
@@ -937,22 +890,13 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p01.jpg",
+    "src": "G:babysit",
     "in": 0,
     "frames": 270,
     "fx": {
-     "kb": [
-      [
-       0.38,
-       0.5,
-       0.86
-      ],
-      [
-       0.62,
-       0.5,
-       0.86
-      ]
-     ]
+     "p": {
+      "v": 47
+     }
     }
    }
   ],
@@ -989,22 +933,14 @@
   "black": 60,
   "shots": [
    {
-    "src": "PH:noaa_p03.jpg",
+    "src": "G:daisy",
     "in": 0,
     "frames": 300,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       0.82
-      ],
-      [
-       0.5,
-       0.5,
-       0.98
-      ]
-     ]
+     "p": {
+      "calf": true,
+      "v": 49
+     }
     }
    }
   ],
@@ -1244,7 +1180,7 @@
    {
     "src": "PH:noaa_p08.jpg",
     "in": 0,
-    "frames": 274,
+    "frames": 548,
     "fx": {
      "kb": [
       [
@@ -1254,25 +1190,6 @@
       ],
       [
        0.62,
-       0.5,
-       0.86
-      ]
-     ]
-    }
-   },
-   {
-    "src": "PH:noaa_p05.jpg",
-    "in": 0,
-    "frames": 274,
-    "fx": {
-     "kb": [
-      [
-       0.62,
-       0.5,
-       0.86
-      ],
-      [
-       0.38,
        0.5,
        0.86
       ]
@@ -1321,7 +1238,7 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p01.jpg",
+    "src": "PH:noaa_p05.jpg",
     "in": 0,
     "frames": 165,
     "fx": {
@@ -1395,22 +1312,15 @@
   "black": 30,
   "shots": [
    {
-    "src": "PH:noaa_p07.jpg",
+    "src": "G:daisy",
     "in": 0,
     "frames": 301,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       1.0
-      ],
-      [
-       0.5,
-       0.48,
-       0.84
-      ]
-     ]
+     "p": {
+      "below": true,
+      "orcas": 3,
+      "kick": "A BULL JOINS?"
+     }
     }
    }
   ],
@@ -1491,22 +1401,13 @@
   "black": 60,
   "shots": [
    {
-    "src": "PH:noaa_p04.jpg",
+    "src": "G:finsring",
     "in": 0,
     "frames": 262,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       0.82
-      ],
-      [
-       0.5,
-       0.5,
-       0.98
-      ]
-     ]
+     "p": {
+      "away": true
+     }
     }
    }
   ],
@@ -1517,22 +1418,13 @@
   "black": 60,
   "shots": [
    {
-    "src": "PH:noaa_p04.jpg",
+    "src": "G:daisy",
     "in": 0,
     "frames": 299,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       0.8
-      ],
-      [
-       0.5,
-       0.5,
-       0.6
-      ]
-     ]
+     "p": {
+      "kick": "STRENGTH IN NUMBERS"
+     }
     }
    }
   ],
@@ -1543,22 +1435,13 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p05.jpg",
+    "src": "G:sonarwide",
     "in": 0,
     "frames": 171,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       1.0
-      ],
-      [
-       0.5,
-       0.48,
-       0.84
-      ]
-     ]
+     "p": {
+      "family": true
+     }
     }
    }
   ],
@@ -1767,23 +1650,13 @@
   "black": 90,
   "shots": [
    {
-    "src": "PH:noaa_p01.jpg",
-    "in": 0,
+    "src": "mk_34154",
+    "in": 8.0,
     "frames": 138,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       0.82
-      ],
-      [
-       0.5,
-       0.5,
-       0.98
-      ]
-     ]
-    }
+     "grade": "sepia"
+    },
+    "src_len": 4.6
    }
   ],
   "overlay": null
@@ -1812,7 +1685,7 @@
     }
    },
    {
-    "src": "PH:noaa_p10.png",
+    "src": "PH:noaa_p01.jpg",
     "in": 0,
     "frames": 195,
     "fx": {
@@ -2036,22 +1909,13 @@
   "black": 0,
   "shots": [
    {
-    "src": "PH:noaa_p05.jpg",
+    "src": "G:babysit",
     "in": 0,
     "frames": 321,
     "fx": {
-     "kb": [
-      [
-       0.5,
-       0.5,
-       0.82
-      ],
-      [
-       0.5,
-       0.5,
-       0.98
-      ]
-     ]
+     "p": {
+      "v": 102
+     }
     }
    }
   ],
