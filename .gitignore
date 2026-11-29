@@ -24,3 +24,6 @@ projects/*/assets/ai/*.webp
 projects/*/graphics/preview/
 projects/*/graphics/out/
 projects/*/graphics/preview/
+projects/*/artifacts/search/commons_files.json
+projects/*/assets/photos/
+projects/*/artifacts/*.log
