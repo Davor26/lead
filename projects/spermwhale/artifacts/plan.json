@@ -1,0 +1,2099 @@
+{
+ "1": {
+  "vis": 588,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_1086",
+    "in": 2.0,
+    "frames": 210,
+    "fx": {},
+    "src_len": 7.0
+   },
+   {
+    "src": "mk_48824",
+    "in": 0.5,
+    "frames": 126,
+    "fx": {
+     "grade": "dusk"
+    },
+    "src_len": 4.2
+   },
+   {
+    "src": "G:calif",
+    "in": 0,
+    "frames": 252,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "2": {
+  "vis": 469,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 469,
+    "fx": {
+     "p": {
+      "form": true,
+      "orcas": 5
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "3": {
+  "vis": 193,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:finsring",
+    "in": 0,
+    "frames": 193,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "4": {
+  "vis": 356,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_4651707268001",
+    "in": 75.5,
+    "frames": 119,
+    "fx": {},
+    "src_len": 3.967
+   },
+   {
+    "src": "wm_05",
+    "in": 84.0,
+    "frames": 119,
+    "fx": {},
+    "src_len": 3.967
+   },
+   {
+    "src": "noaa_4569239085001",
+    "in": 20.0,
+    "frames": 118,
+    "fx": {},
+    "src_len": 3.933
+   }
+  ],
+  "overlay": null
+ },
+ "5": {
+  "vis": 314,
+  "black": 30,
+  "shots": [
+   {
+    "src": "PH:noaa_p04.jpg",
+    "in": 0,
+    "frames": 314,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "6": {
+  "vis": 177,
+  "black": 60,
+  "shots": [
+   {
+    "src": "BLACK",
+    "in": 0,
+    "frames": 177,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "7": {
+  "vis": 403,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_9668",
+    "in": 0.5,
+    "frames": 101,
+    "fx": {
+     "grade": "dark"
+    },
+    "src_len": 3.367
+   },
+   {
+    "src": "G:sonarsquid",
+    "in": 0,
+    "frames": 101,
+    "fx": {
+     "p": {
+      "v": 7
+     }
+    }
+   },
+   {
+    "src": "mk_15974",
+    "in": 2.0,
+    "frames": 101,
+    "fx": {
+     "grade": "sepia"
+    },
+    "src_len": 3.367
+   },
+   {
+    "src": "mk_34154",
+    "in": 3.0,
+    "frames": 100,
+    "fx": {
+     "grade": "sepia"
+    },
+    "src_len": 3.333
+   }
+  ],
+  "overlay": null
+ },
+ "8": {
+  "vis": 245,
+  "black": 30,
+  "shots": [
+   {
+    "src": "PH:noaa_p07.jpg",
+    "in": 0,
+    "frames": 245,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "9": {
+  "vis": 167,
+  "black": 90,
+  "shots": [
+   {
+    "src": "G:swtitle",
+    "in": 0,
+    "frames": 167,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "10": {
+  "vis": 408,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p05.jpg",
+    "in": 0,
+    "frames": 408,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "11": {
+  "vis": 106,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p08.jpg",
+    "in": 0,
+    "frames": 106,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "12": {
+  "vis": 385,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:swsize",
+    "in": 0,
+    "frames": 385,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "13": {
+  "vis": 276,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p05.jpg",
+    "in": 0,
+    "frames": 276,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "14": {
+  "vis": 298,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:jaw",
+    "in": 0,
+    "frames": 298,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "15": {
+  "vis": 363,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:cutaway",
+    "in": 0,
+    "frames": 363,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "16": {
+  "vis": 388,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_15974",
+    "in": 12.0,
+    "frames": 388,
+    "fx": {
+     "grade": "sepia"
+    },
+    "src_len": 12.933
+   }
+  ],
+  "overlay": null
+ },
+ "17": {
+  "vis": 323,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p02.jpg",
+    "in": 0,
+    "frames": 162,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   },
+   {
+    "src": "mk_9668",
+    "in": 5.0,
+    "frames": 161,
+    "fx": {
+     "grade": "night"
+    },
+    "src_len": 5.367
+   }
+  ],
+  "overlay": null
+ },
+ "18": {
+  "vis": 231,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:cutaway",
+    "in": 0,
+    "frames": 231,
+    "fx": {
+     "p": {
+      "sound": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "19": {
+  "vis": 365,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:db",
+    "in": 0,
+    "frames": 365,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "20": {
+  "vis": 391,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:diverfar",
+    "in": 0,
+    "frames": 391,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "21": {
+  "vis": 290,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:sonarsquid",
+    "in": 0,
+    "frames": 290,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "22": {
+  "vis": 353,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_2221891724001",
+    "in": 72.0,
+    "frames": 353,
+    "fx": {},
+    "src_len": 11.767
+   }
+  ],
+  "overlay": null
+ },
+ "23": {
+  "vis": 271,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:sonarwide",
+    "in": 0,
+    "frames": 271,
+    "fx": {
+     "p": {
+      "orcas": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "24": {
+  "vis": 446,
+  "black": 60,
+  "shots": [
+   {
+    "src": "noaa_4569239085001",
+    "in": 168.0,
+    "frames": 446,
+    "fx": {
+     "slow": 1.2
+    },
+    "src_len": 12.389
+   }
+  ],
+  "overlay": null
+ },
+ "25": {
+  "vis": 145,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p02.jpg",
+    "in": 0,
+    "frames": 145,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "26": {
+  "vis": 353,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:depth",
+    "in": 0,
+    "frames": 353,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "27": {
+  "vis": 263,
+  "black": 30,
+  "shots": [
+   {
+    "src": "mk_9668",
+    "in": 1.0,
+    "frames": 263,
+    "fx": {
+     "grade": "night",
+     "slow": 1.3
+    },
+    "src_len": 6.744
+   }
+  ],
+  "overlay": null
+ },
+ "28": {
+  "vis": 439,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:suckers",
+    "in": 0,
+    "frames": 439,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "29": {
+  "vis": 193,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:squid",
+    "in": 0,
+    "frames": 193,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "30": {
+  "vis": 320,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:rise",
+    "in": 0,
+    "frames": 320,
+    "fx": {
+     "p": {
+      "fins": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "31": {
+  "vis": 297,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p04.jpg",
+    "in": 0,
+    "frames": 297,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "32": {
+  "vis": 448,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:blowhole",
+    "in": 0,
+    "frames": 448,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "33": {
+  "vis": 311,
+  "black": 30,
+  "shots": [
+   {
+    "src": "PH:noaa_p01.jpg",
+    "in": 0,
+    "frames": 311,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "34": {
+  "vis": 624,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_35659",
+    "in": 0,
+    "frames": 125,
+    "fx": {
+     "slow": 1.014
+    },
+    "src_len": 4.109
+   },
+   {
+    "src": "G:vertical",
+    "in": 0,
+    "frames": 499,
+    "fx": {
+     "p": {
+      "label": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "35": {
+  "vis": 301,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:vertical",
+    "in": 0,
+    "frames": 301,
+    "fx": {
+     "p": {
+      "boat": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "36": {
+  "vis": 197,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:vertical",
+    "in": 0,
+    "frames": 197,
+    "fx": {
+     "p": {
+      "close": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "37": {
+  "vis": 241,
+  "black": 60,
+  "shots": [
+   {
+    "src": "noaa_1092315332001",
+    "in": 38.0,
+    "frames": 241,
+    "fx": {},
+    "src_len": 8.033
+   }
+  ],
+  "overlay": null
+ },
+ "38": {
+  "vis": 217,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_21612",
+    "in": 0.5,
+    "frames": 217,
+    "fx": {
+     "grade": "sepia"
+    },
+    "src_len": 7.233
+   }
+  ],
+  "overlay": null
+ },
+ "39": {
+  "vis": 392,
+  "black": 0,
+  "shots": [
+   {
+    "src": "IMG:spermwhale_ai_01_essex_painting.jpg",
+    "in": 0,
+    "frames": 392,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.42,
+       0.5,
+       0.82
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "40": {
+  "vis": 321,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:mobydick",
+    "in": 0,
+    "frames": 321,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "41": {
+  "vis": 330,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_4059",
+    "in": 2.0,
+    "frames": 165,
+    "fx": {},
+    "src_len": 5.5
+   },
+   {
+    "src": "PH:noaa_p10.png",
+    "in": 0,
+    "frames": 165,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.95
+      ],
+      [
+       0.5,
+       0.45,
+       0.8
+      ]
+     ],
+     "grade": "grey"
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "42": {
+  "vis": 184,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:noaa_p07.jpg",
+    "in": 0,
+    "frames": 184,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "43": {
+  "vis": 380,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p07.jpg",
+    "in": 0,
+    "frames": 380,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "44": {
+  "vis": 251,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p08.jpg",
+    "in": 0,
+    "frames": 251,
+    "fx": {
+     "kb": [
+      [
+       0.62,
+       0.5,
+       0.86
+      ],
+      [
+       0.38,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "45": {
+  "vis": 360,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:babysit",
+    "in": 0,
+    "frames": 360,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "46": {
+  "vis": 324,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p05.jpg",
+    "in": 0,
+    "frames": 324,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "47": {
+  "vis": 270,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p01.jpg",
+    "in": 0,
+    "frames": 270,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "48": {
+  "vis": 438,
+  "black": 30,
+  "shots": [
+   {
+    "src": "PH:noaa_p03.jpg",
+    "in": 0,
+    "frames": 438,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.55,
+       0.8
+      ],
+      [
+       0.5,
+       0.5,
+       0.6
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "49": {
+  "vis": 300,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:noaa_p03.jpg",
+    "in": 0,
+    "frames": 300,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "50": {
+  "vis": 547,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:families",
+    "in": 0,
+    "frames": 547,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "51": {
+  "vis": 121,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 121,
+    "fx": {
+     "p": {
+      "form": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "52": {
+  "vis": 453,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 453,
+    "fx": {
+     "p": {
+      "kick": "THE MARGUERITE FORMATION"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "53": {
+  "vis": 291,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 291,
+    "fx": {
+     "p": {
+      "calf": true,
+      "tails": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "54": {
+  "vis": 217,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 217,
+    "fx": {
+     "p": {
+      "mode": "out"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "55": {
+  "vis": 280,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 280,
+    "fx": {
+     "p": {
+      "kick": "ONE ENORMOUS ANIMAL",
+      "orcas": 3
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "56": {
+  "vis": 162,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_26548",
+    "in": 1.0,
+    "frames": 162,
+    "fx": {},
+    "src_len": 5.4
+   }
+  ],
+  "overlay": null
+ },
+ "57": {
+  "vis": 221,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 221,
+    "fx": {
+     "p": {
+      "kick": "THE STUDY",
+      "big": "PITMAN ET AL., 2001",
+      "small": "MARINE MAMMAL SCIENCE",
+      "size": 100
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "58": {
+  "vis": 386,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:pullback",
+    "in": 0,
+    "frames": 386,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "59": {
+  "vis": 352,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:finsring",
+    "in": 0,
+    "frames": 352,
+    "fx": {
+     "p": {
+      "drift": true,
+      "n": 5
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "60": {
+  "vis": 217,
+  "black": 30,
+  "shots": [
+   {
+    "src": "noaa_4264909079001",
+    "in": 20.0,
+    "frames": 217,
+    "fx": {},
+    "src_len": 7.233
+   }
+  ],
+  "overlay": null
+ },
+ "61": {
+  "vis": 245,
+  "black": 90,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 245,
+    "fx": {
+     "p": {
+      "kick": "THE COST",
+      "big": "35 ORCAS. 4 HOURS. 1 WHALE.",
+      "size": 96
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "62": {
+  "vis": 430,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:wash",
+    "in": 0,
+    "frames": 215,
+    "fx": {
+     "p": {
+      "stage": 1,
+      "notxt": true
+     }
+    }
+   },
+   {
+    "src": "G:wash",
+    "in": 0,
+    "frames": 215,
+    "fx": {
+     "p": {
+      "stage": 2,
+      "notxt": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "63": {
+  "vis": 548,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p08.jpg",
+    "in": 0,
+    "frames": 274,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   },
+   {
+    "src": "PH:noaa_p05.jpg",
+    "in": 0,
+    "frames": 274,
+    "fx": {
+     "kb": [
+      [
+       0.62,
+       0.5,
+       0.86
+      ],
+      [
+       0.38,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "64": {
+  "vis": 315,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:finsring",
+    "in": 0,
+    "frames": 315,
+    "fx": {
+     "p": {
+      "away": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "65": {
+  "vis": 271,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:finsring",
+    "in": 0,
+    "frames": 271,
+    "fx": {
+     "p": {
+      "fade": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "66": {
+  "vis": 165,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p01.jpg",
+    "in": 0,
+    "frames": 165,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.9
+      ],
+      [
+       0.5,
+       0.5,
+       0.75
+      ]
+     ],
+     "grade": "grey"
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "67": {
+  "vis": 409,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:migrate",
+    "in": 0,
+    "frames": 409,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "68": {
+  "vis": 507,
+  "black": 30,
+  "shots": [
+   {
+    "src": "mk_8660",
+    "in": 5.0,
+    "frames": 254,
+    "fx": {},
+    "src_len": 8.467
+   },
+   {
+    "src": "mk_26283",
+    "in": 2.0,
+    "frames": 253,
+    "fx": {},
+    "src_len": 8.433
+   }
+  ],
+  "overlay": null
+ },
+ "69": {
+  "vis": 262,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:headorca",
+    "in": 0,
+    "frames": 262,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "70": {
+  "vis": 301,
+  "black": 30,
+  "shots": [
+   {
+    "src": "PH:noaa_p07.jpg",
+    "in": 0,
+    "frames": 301,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "71": {
+  "vis": 185,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:turnaway",
+    "in": 0,
+    "frames": 185,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "72": {
+  "vis": 152,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_20885",
+    "in": 0.0,
+    "frames": 152,
+    "fx": {},
+    "src_len": 5.067
+   }
+  ],
+  "overlay": null
+ },
+ "73": {
+  "vis": 482,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:bremer",
+    "in": 0,
+    "frames": 482,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "74": {
+  "vis": 384,
+  "black": 30,
+  "shots": [
+   {
+    "src": "mk_42006",
+    "in": 0.0,
+    "frames": 384,
+    "fx": {
+     "grade": "murk",
+     "slow": 1.3
+    },
+    "src_len": 9.846
+   }
+  ],
+  "overlay": null
+ },
+ "75": {
+  "vis": 280,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:cloud",
+    "in": 0,
+    "frames": 280,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "76": {
+  "vis": 262,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:noaa_p04.jpg",
+    "in": 0,
+    "frames": 262,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "77": {
+  "vis": 299,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:noaa_p04.jpg",
+    "in": 0,
+    "frames": 299,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.8
+      ],
+      [
+       0.5,
+       0.5,
+       0.6
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "78": {
+  "vis": 171,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p05.jpg",
+    "in": 0,
+    "frames": 171,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "79": {
+  "vis": 249,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:codas",
+    "in": 0,
+    "frames": 249,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "80": {
+  "vis": 419,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:carib",
+    "in": 0,
+    "frames": 419,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "81": {
+  "vis": 637,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 318,
+    "fx": {
+     "p": {
+      "kick": "PROJECT CETI \u00b7 WITH MIT \u00b7 2024",
+      "big": "DOMINICA \u2014 ~9,000 CODAS",
+      "size": 96
+     }
+    }
+   },
+   {
+    "src": "G:codas",
+    "in": 0,
+    "frames": 319,
+    "fx": {
+     "p": {
+      "kick": "RHYTHM \u00b7 TEMPO \u00b7 SMALL VARIATIONS"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "82": {
+  "vis": 389,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 389,
+    "fx": {
+     "p": {
+      "form": true,
+      "kick": "GATHERING"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "83": {
+  "vis": 225,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 225,
+    "fx": {
+     "p": {
+      "below": true,
+      "orcas": 3
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "84": {
+  "vis": 161,
+  "black": 60,
+  "shots": [
+   {
+    "src": "BLACK",
+    "in": 0,
+    "frames": 161,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "85": {
+  "vis": 385,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_17043",
+    "in": 3.0,
+    "frames": 385,
+    "fx": {
+     "grade": "sepia"
+    },
+    "src_len": 12.833
+   }
+  ],
+  "overlay": null
+ },
+ "86": {
+  "vis": 372,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_35347",
+    "in": 3.0,
+    "frames": 186,
+    "fx": {
+     "grade": "sepia"
+    },
+    "src_len": 6.2
+   },
+   {
+    "src": "mk_44372",
+    "in": 2.0,
+    "frames": 186,
+    "fx": {},
+    "src_len": 6.2
+   }
+  ],
+  "overlay": null
+ },
+ "87": {
+  "vis": 453,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 226,
+    "fx": {
+     "p": {
+      "kick": "CONSERVATION STATUS",
+      "big": "IUCN \u2014 VULNERABLE",
+      "color": "#f2b866"
+     }
+    }
+   },
+   {
+    "src": "mk_27950",
+    "in": 0.5,
+    "frames": 227,
+    "fx": {},
+    "src_len": 7.567
+   }
+  ],
+  "overlay": null
+ },
+ "88": {
+  "vis": 588,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_44400",
+    "in": 1.0,
+    "frames": 294,
+    "fx": {},
+    "src_len": 9.8
+   },
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 294,
+    "fx": {
+     "p": {
+      "kick": "AMBERGRIS",
+      "big": "WORTH MORE THAN GOLD",
+      "small": "to perfume makers",
+      "size": 104
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "89": {
+  "vis": 138,
+  "black": 90,
+  "shots": [
+   {
+    "src": "PH:noaa_p01.jpg",
+    "in": 0,
+    "frames": 138,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "90": {
+  "vis": 390,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:noaa_p11.jpg",
+    "in": 0,
+    "frames": 195,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   },
+   {
+    "src": "PH:noaa_p10.png",
+    "in": 0,
+    "frames": 195,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "91": {
+  "vis": 210,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:turnaway",
+    "in": 0,
+    "frames": 210,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ },
+ "92": {
+  "vis": 309,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:swsize",
+    "in": 0,
+    "frames": 309,
+    "fx": {
+     "p": {
+      "orca": true,
+      "kick": "FIRST: SIZE"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "93": {
+  "vis": 303,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 303,
+    "fx": {
+     "p": {
+      "calf": true,
+      "kick": "SECOND: THE GROUP"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "94": {
+  "vis": 302,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:sonarwide",
+    "in": 0,
+    "frames": 302,
+    "fx": {
+     "p": {
+      "family": true,
+      "kick": "THIRD: THE SOUND"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "95": {
+  "vis": 356,
+  "black": 30,
+  "shots": [
+   {
+    "src": "wm_00",
+    "in": 17.5,
+    "frames": 178,
+    "fx": {},
+    "src_len": 5.933
+   },
+   {
+    "src": "wm_02",
+    "in": 16.0,
+    "frames": 178,
+    "fx": {},
+    "src_len": 5.933
+   }
+  ],
+  "overlay": null
+ },
+ "96": {
+  "vis": 272,
+  "black": 60,
+  "shots": [
+   {
+    "src": "noaa_3629965805001",
+    "in": 50.0,
+    "frames": 272,
+    "fx": {},
+    "src_len": 9.067
+   }
+  ],
+  "overlay": null
+ },
+ "97": {
+  "vis": 436,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_4569239085001",
+    "in": 200.0,
+    "frames": 436,
+    "fx": {},
+    "src_len": 14.533
+   }
+  ],
+  "overlay": null
+ },
+ "98": {
+  "vis": 461,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:daisy",
+    "in": 0,
+    "frames": 461,
+    "fx": {
+     "p": {
+      "below": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "99": {
+  "vis": 536,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:abyss",
+    "in": 0,
+    "frames": 536,
+    "fx": {
+     "p": {
+      "q": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "100": {
+  "vis": 352,
+  "black": 60,
+  "shots": [
+   {
+    "src": "noaa_2221891724001",
+    "in": 96.0,
+    "frames": 176,
+    "fx": {},
+    "src_len": 5.867
+   },
+   {
+    "src": "PH:noaa_p02.jpg",
+    "in": 0,
+    "frames": 176,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "101": {
+  "vis": 239,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:abyss",
+    "in": 0,
+    "frames": 239,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "102": {
+  "vis": 321,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:noaa_p05.jpg",
+    "in": 0,
+    "frames": 321,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "103": {
+  "vis": 333,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:noaa_p07.jpg",
+    "in": 0,
+    "frames": 333,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "104": {
+  "vis": 306,
+  "black": 246,
+  "shots": [
+   {
+    "src": "G:endcard",
+    "in": 0,
+    "frames": 306,
+    "fx": {}
+   }
+  ],
+  "overlay": null
+ }
+}
