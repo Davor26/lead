@@ -17,13 +17,14 @@ def get(u):
         try: r = requests.get(u, headers=H, timeout=120)
         except Exception as e: print('err', e, flush=True); time.sleep(30); continue
         if r.status_code == 200 and b'Wikimedia Error' not in r.content[:3000]: time.sleep(15); return r
-        print('wait', r.status_code, flush=True); time.sleep(300)
+        print('wait', r.status_code, u, flush=True); time.sleep(120)
 n = max([int(k[4:6]) for k in meta if k.startswith('wm_p')] + [0])
 for f in PICK:
     k = 'File:' + f
     if k in have: continue
     v = d[k]; url = html.unescape(v['url']).split('?')[0]
-    r = get(url)
+    tw = 1920 if v['w'] > 1920 else (1280 if v['w'] > 1280 else 0)
+    r = get(url.replace('/commons/', '/commons/thumb/') + f'/{tw}px-' + url.rsplit('/', 1)[1] if tw else url)
     if not r: print('fail', f); continue
     n += 1; name = f'wm_p{n:02d}.jpg'
     open(P/'assets/photos'/name, 'wb').write(r.content)
