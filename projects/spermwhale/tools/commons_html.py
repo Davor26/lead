@@ -8,13 +8,14 @@ res = json.load(open(out_f)) if out_f.exists() else {}
 def get(u):
     for i in range(8):
         r = requests.get(u, headers=H, timeout=60)
-        if r.status_code == 200 and 'Wikimedia Error' not in r.text[:400]: time.sleep(8); return r.text
+        if r.status_code == 200 and 'Wikimedia Error' not in r.text[:400]: time.sleep(22); return r.text
         print('  rate-limited, waiting 11 min', r.status_code, flush=True); time.sleep(660)
     return ''
 skip = re.compile(r'\.(svg|ogg|wav|oga|mp3|png)$|range|map|skelet|squelette|distribution|catches|museum|dead|strand|Kaskelot|Revelation|Whippomorpha|Winter_Sperm|Redcar|tag_|marca|blauwal', re.I)
+WANT = re.compile(r'Mother|mother|calf|Two_sperm|Four_sperm|pod|Sequence|diving|blow|surfacing|from_above|Tim_Cole|Anim1753|Zoomed|close_up|Strait|Oban|Physeter_macrocephalus_2009|Sperm_whale_12|Sperm_whale\.jpg|Pottwal|vitaly_sokol-dbw(3|4|10|12|14|15)sol\.jpg|about_to_Dive|Surface_Feeding|engrav|Engrav|whaling|Whaling|harpoon|Beale|Moby|Essex|Kaikoura-514081')
 for cat in sys.argv[1:]:
     h = get('https://commons.wikimedia.org/wiki/' + cat)
-    files = sorted(set(re.findall(r'href="/wiki/(File:[^"]+)"', h)))
+    files = sorted(f for f in set(re.findall(r'href="/wiki/(File:[^"]+)"', h)) if WANT.search(f))
     print(cat, len(files), flush=True)
     for f in files:
         if (f in res and res[f]['licence']) or skip.search(f): continue
