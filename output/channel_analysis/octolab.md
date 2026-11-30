@@ -94,3 +94,24 @@ This is good news, because the demand is proven. But the audience has already se
 - How orcas mourn their dead (Tahlequah, 2018)
 - Why gray whales are the orcas' most underrated rival
 - The colossal squid: why no one has filmed one alive, deep sea
+
+## 6. Thumbnail analysis (top 16 vs bottom 16 of the 25+ min era)
+
+Their best and worst videos use the same visual style: AI-made, ultra-realistic animals on a black background, 2–4 words of bold text with one word in red. So the style alone does not explain success. The differences:
+
+| | Top 16 (228k – 8.4M views) | Bottom 16 (1.5k – 10k views) |
+|---|---|---|
+| Subject | Big marine mammals: orcas, sperm whales, blue whales, bears, seals | Small or odd animals: axolotl, mudskipper, walking shark, cuttlefish, mammoth |
+| Framing | One giant head filling 60–70% of the frame, eye or teeth sharp, often looking at the viewer | Whole bodies, two-animal fight scenes, busy layouts |
+| Scale | A tiny diver with a torch in 5 of 16 | Rarely |
+| Text | An emotion or a mystery: "WE CAN'T EXPLAIN" (5 of 16), "run.", "Worse than Orca?", "IT SHOULDN'T EXIST" | A description: "SHARK THAT WALKS", "TREE CLIMBER", "GIANT SQUID KILLER", "KING OF DISGUISE" |
+| Background | Black or very dark | Several bright or colourful ones |
+| Violence | Rare (1 of 16) | Frequent (blood and fights in 5 of 16), and it did not help |
+
+Takeaways for Naturexplore:
+1. One huge head, eye visible, filling most of the frame, on a near-black background.
+2. Text that asks a question or states a mystery, never one that describes the animal. 2–3 words, one word in red.
+3. Add a tiny human or a smaller animal for scale.
+4. No blood needed: their gory thumbnails are among their weakest.
+5. Their newest style (serif font with a red underline: "Worse than Orca?", "Not a BEAR?", "Real MAN-EATER") already scores well. It is worth an A/B test.
+6. Our difference: real animals (NOAA photos) instead of AI images, which supports the "true stories" angle.
