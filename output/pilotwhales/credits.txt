@@ -1,0 +1,55 @@
+WHY ORCAS FLEE FROM PILOT WHALES — Naturexplore
+
+FOOTAGE (provider | title | URL | licence)
+NOAA Fisheries | B-Roll: Winter 2015 Killer Whale Research Cruise on NOAA Ship Bell M. Shimada | https://videos.fisheries.noaa.gov/detail/videos/b-roll:-whales-and-dolphins/video/4088998754001/b-roll:-winter-2015-killer-whale-research-cruise-on-noaa-ship-bell-m.-shimada | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | UAV Reveals Killer Whales in Striking Detail | https://videos.fisheries.noaa.gov/detail/videos/dolphins-porpoises/video/4569239085001/uav-reveals-killer-whales-in-striking-detail | Public domain (U.S. Government work; credit: NOAA Fisheries)
+Mixkit | underwater plankton | https://mixkit.co/free-stock-video/underwater-plankton-9668/ | Mixkit Stock Video Free License (free for commercial use, no attribution required)
+NOAA Fisheries | B-Roll: Southern Resident Killer Whales & NOAA Research | https://videos.fisheries.noaa.gov/detail/videos/b-roll:-whales-and-dolphins/video/3629965805001/b-roll:-southern-resident-killer-whales-noaa-research | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | B-Roll: Aerial Hexacopter Footage of Northern Resident Killer Whales | https://videos.fisheries.noaa.gov/detail/videos/b-roll:-whales-and-dolphins/video/4264909079001/b-roll:-aerial-hexacopter-footage-of-northern-resident-killer-whales | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | B-Roll: Killer Whales in Alaska | https://videos.fisheries.noaa.gov/detail/videos/b-roll:-whales-and-dolphins/video/1092315332001/b-roll:-killer-whales-in-alaska | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | B-Roll: Type D Killer Whale Discovery and Sampling | https://videos.fisheries.noaa.gov/detail/videos/b-roll-packages---all/video/6011240148001/b-roll:-type-d-killer-whale-discovery-and-sampling | Public domain (U.S. Government work; credit: NOAA Fisheries)
+Wikimedia Commons | Killer whales swimming in the wild — Fair Projects | https://commons.wikimedia.org/wiki/File%3AKiller_whales_swimming_in_the_wild.webm | CC BY 3.0
+Mixkit | waves on the sand of a sunny beach | https://mixkit.co/free-stock-video/waves-on-the-sand-of-a-sunny-beach-44400/ | Mixkit Stock Video Free License (free for commercial use, no attribution required)
+Mixkit | waves out on the ocean | https://mixkit.co/free-stock-video/waves-out-on-the-ocean-26283/ | Mixkit Stock Video Free License (free for commercial use, no attribution required)
+
+PHOTOGRAPHS (provider | title — author | URL | licence)
+NOAA Fisheries | A group of short-finned pilot whales from the air — NOAA Fisheries | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | Short-finned pilot whale spyhopping — NOAA Fisheries | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | Short-finned pilot whale surfacing — NOAA Fisheries/SEFSC | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries/SEFSC)
+NOAA Fisheries | Long-finned pilot whale spyhopping — NOAA Fisheries | https://www.fisheries.noaa.gov/species/long-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | Killer whales surfacing toward the camera, Hawaii — NOAA Fisheries/PIFSC | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries/PIFSC)
+NOAA Fisheries | A pair of pilot whales at the surface — NOAA Fisheries | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | Two short-finned pilot whales from the air — NOAA Fisheries | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries)
+NOAA Fisheries | Two short-finned pilot whales spyhopping — NOAA Fisheries | https://www.fisheries.noaa.gov/species/short-finned-pilot-whale | Public domain (U.S. Government work; credit: NOAA Fisheries)
+
+MUSIC
+Mixkit | "Fallen (Asper)" — Eugenio Mininni | https://assets.mixkit.co/music/565/565.mp3 | Mixkit Stock Music Free License
+Mixkit | "Selpan" — Eugenio Mininni | https://assets.mixkit.co/music/612/612.mp3 | Mixkit Stock Music Free License
+Mixkit | "Vastness" — Andrew Ev | https://assets.mixkit.co/music/184/184.mp3 | Mixkit Stock Music Free License
+Mixkit | "Forest Mist Whispers" — Alejandro Magaña (A. M.) | https://assets.mixkit.co/music/148/148.mp3 | Mixkit Stock Music Free License
+Mixkit | "Echoes" — Andrew Ev | https://assets.mixkit.co/music/188/188.mp3 | Mixkit Stock Music Free License
+Mixkit | "Silent Descent" — Eugenio Mininni | https://assets.mixkit.co/music/614/614.mp3 | Mixkit Stock Music Free License
+Mixkit | "Classical vibes 2" — Grigoriy Nuzhny | https://assets.mixkit.co/music/682/682.mp3 | Mixkit Stock Music Free License
+Mixkit | "Classical vibes 3" — Grigoriy Nuzhny | https://assets.mixkit.co/music/683/683.mp3 | Mixkit Stock Music Free License
+Mixkit | "The Farewell" — Eugenio Mininni | https://assets.mixkit.co/music/546/546.mp3 | Mixkit Stock Music Free License
+
+NARRATION
+Piper TTS (rhasspy/piper, MIT) | voice en_GB-cori-high | https://huggingface.co/rhasspy/piper-voices | trained on LibriVox recordings (public domain)
+
+MAP DATA
+Natural Earth via world-atlas | land 50m / 10m | https://github.com/topojson/world-atlas | Public domain
+
+GRAPHICS
+Diagrams, maps, text cards and silhouettes (pilot whale and orca silhouettes, the chase, mobbing, playback experiments, maps, size comparison, life timeline): original artwork made for this film (Naturexplore).
+
+SCIENCE
+Selbmann, A. et al. (2022). Occurrence of long-finned pilot whales and killer whales in Icelandic coastal waters and their interspecific interactions. Acta Ethologica 25.
+de Stephanis, R. et al. (2015). Mobbing-like behavior by pilot whales towards killer whales: a response to resource competition or perceived predation risk? Acta Ethologica 18.
+Curé, C. et al. (2012). Pilot whales attracted to killer whale sounds: acoustically-mediated interspecific interactions in cetaceans. PLoS ONE 7(12): e52201.
+Curé, C. et al. (2019). Evidence for discrimination between feeding sounds of familiar fish and unfamiliar mammal-eating killer whale ecotypes by long-finned pilot whales. Animal Cognition 22.
+Aguilar Soto, N. et al. (2008). Cheetahs of the deep sea: deep foraging sprints in short-finned pilot whales off Tenerife (Canary Islands). Journal of Animal Ecology 77: 936–947.
+Mrusczok, M.-T. et al. (2023). First account of apparent alloparental care of a long-finned pilot whale calf by a female killer whale. Canadian Journal of Zoology 101.
+Baumgartner, C. D. et al. (2025). Interactions between killer whales and neonate long-finned pilot whales off South Iceland. Ecology and Evolution.
+Ellis, S. et al. (2024). The evolution of menopause in toothed whales. Nature 627: 579–585.
+Amos, B., Schlötterer, C. & Tautz, D. (1993). Social structure of pilot whales revealed by analytical DNA profiling. Science 260: 670–672.
+Stranding figures: New Zealand Department of Conservation (2017); Tasmanian government reports via Reuters/SBS (2020).

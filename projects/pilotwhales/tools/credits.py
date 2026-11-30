@@ -32,7 +32,7 @@ for seg in mp['segments']:
     if seg[0] not in used_m: used_m.append(seg[0])
 out = ["WHY ORCAS FLEE FROM PILOT WHALES — Naturexplore", '', 'FOOTAGE (provider | title | URL | licence)'] + foot
 out += ['', 'PHOTOGRAPHS (provider | title — author | URL | licence)'] + photos
-out += ['', 'AI IMAGES'] + ai
+out += (['', 'AI IMAGES'] + ai) if ai else []
 out += ['', 'MUSIC'] + [f"{music[m]['provider']} | \"{music[m]['title']}\" — {music[m]['author']} | {music[m]['page_url']} | {music[m]['licence']}" for m in used_m]
 out += ['', 'NARRATION', 'Piper TTS (rhasspy/piper, MIT) | voice en_GB-cori-high | https://huggingface.co/rhasspy/piper-voices | trained on LibriVox recordings (public domain)',
         '', 'MAP DATA', 'Natural Earth via world-atlas | land 50m / 10m | https://github.com/topojson/world-atlas | Public domain',
