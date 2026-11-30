@@ -1,11 +1,15 @@
-TITLE
-Why Even Orcas Think Twice About Sperm Whales
+TITLE (recommended after the OctoLab analysis)
+Why Most Orcas Never Dare to Attack Sperm Whales
+
+Thumbnail: thumbnail_6_orcas_dont_dare.jpg (A/B test against thumbnail_3_35_orcas_1_whale.jpg)
 
 (alternatives)
-35 Orcas. 4 Hours. 1 Whale. The Animal Orcas Hesitate Over
-The Whale That Orcas Struggle to Hunt
+Why Even Orcas Think Twice About Sperm Whales (original title)
+35 Orcas. 4 Hours. 1 Whale. Why Orcas Fear Sperm Whale Families
 
 DESCRIPTION
+The true story, with the science and the sources: no gore and no myths.
+
 California, October 1997. A research ship watches 35 orcas attack a group of nine sperm whales. The whales pull into a tight circle, heads together and tails out, like the petals of a flower, and hold off the attack for about four hours.
 
 Orcas kill great white sharks and blue whales. So why is the sperm whale one of the hardest animals in the sea for them to take down?
@@ -47,3 +51,17 @@ Narration voice: Piper TTS. Essex illustration: AI-generated image (muapi / Imag
 
 TAGS
 sperm whale, orca, killer whale, sperm whale vs orca, marguerite formation, Moby Dick, Essex, Project CETI, whale codas, giant squid, Bremer Bay, ocean documentary, wildlife documentary, Naturexplore
+
+SHORTS (vertical 1080x1920, in shorts/). Post one every 2–3 days after the main video. Pin a comment linking the full documentary.
+
+1. short_1_35_orcas_vs_9_sperm_whales.mp4
+   Title: 35 Orcas vs 9 Sperm Whales: What Happened Next #shorts
+   Description: October 1997, off California. Full documentary on Naturexplore. #spermwhale #orca #killerwhale #ocean
+
+2. short_2_loudest_animal_on_earth.mp4
+   Title: The Loudest Animal on Earth Is Not What You Think #shorts
+   Description: Sperm whale clicks reach ~230 dB underwater. Full documentary on Naturexplore. #spermwhale #ocean #animals
+
+3. short_3_they_make_a_flower.mp4
+   Title: When Orcas Attack, Sperm Whales Make a Flower #shorts
+   Description: The marguerite formation, the sperm whales' defence against orcas. Full documentary on Naturexplore. #spermwhale #orca #wildlife
