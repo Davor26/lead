@@ -1,0 +1,1 @@
+[{"name": "natl", "dur": 8, "params": {}, "still": true, "at": 5.0, "out": "preview/04_natl.png"}, {"name": "anatomy", "dur": 8, "params": {}, "still": true, "at": 5.0, "out": "preview/12_anatomy.png"}, {"name": "pwsize", "dur": 8, "params": {"orca": true}, "still": true, "at": 5.0, "out": "preview/14_pwsize.png"}]

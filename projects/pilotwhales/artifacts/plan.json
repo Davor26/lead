@@ -1,0 +1,1946 @@
+{
+ "1": {
+  "vis": 468,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_4088998754001",
+    "in": 204.0,
+    "frames": 468,
+    "fx": {},
+    "src_len": 15.6
+   }
+  ],
+  "overlay": null
+ },
+ "2": {
+  "vis": 259,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:chase",
+    "in": 0,
+    "frames": 259,
+    "fx": {
+     "p": {
+      "stage": "appear"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "3": {
+  "vis": 317,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:chase",
+    "in": 0,
+    "frames": 317,
+    "fx": {
+     "p": {
+      "stage": "flee"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "4": {
+  "vis": 251,
+  "black": 30,
+  "shots": [
+   {
+    "src": "noaa_4569239085001",
+    "in": 20.0,
+    "frames": 251,
+    "fx": {},
+    "src_len": 8.367
+   }
+  ],
+  "overlay": null
+ },
+ "5": {
+  "vis": 131,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:weight",
+    "in": 0,
+    "frames": 131,
+    "fx": {
+     "p": {
+      "third": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "6": {
+  "vis": 419,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p05.jpg",
+    "in": 0,
+    "frames": 190,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   },
+   {
+    "src": "G:natl",
+    "in": 0,
+    "frames": 229,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "7": {
+  "vis": 224,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p06.jpg",
+    "in": 0,
+    "frames": 224,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "8": {
+  "vis": 155,
+  "black": 90,
+  "shots": [
+   {
+    "src": "G:pwtitle",
+    "in": 0,
+    "frames": 155,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "9": {
+  "vis": 309,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p03.jpg",
+    "in": 0,
+    "frames": 309,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "10": {
+  "vis": 345,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:dfamily",
+    "in": 0,
+    "frames": 345,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "11": {
+  "vis": 553,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:ranges",
+    "in": 0,
+    "frames": 553,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "12": {
+  "vis": 390,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p01.jpg",
+    "in": 0,
+    "frames": 170,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   },
+   {
+    "src": "G:anatomy",
+    "in": 0,
+    "frames": 220,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "13": {
+  "vis": 442,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:follow",
+    "in": 0,
+    "frames": 442,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "14": {
+  "vis": 385,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:pwsize",
+    "in": 0,
+    "frames": 385,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "15": {
+  "vis": 247,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:pwsize",
+    "in": 0,
+    "frames": 247,
+    "fx": {
+     "p": {
+      "orca": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "16": {
+  "vis": 166,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p08.jpg",
+    "in": 0,
+    "frames": 166,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "17": {
+  "vis": 151,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_9668",
+    "in": 0.5,
+    "frames": 151,
+    "fx": {
+     "grade": "dark"
+    },
+    "src_len": 5.033
+   }
+  ],
+  "overlay": null
+ },
+ "18": {
+  "vis": 227,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:pwdepth",
+    "in": 0,
+    "frames": 227,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "19": {
+  "vis": 502,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:canary",
+    "in": 0,
+    "frames": 502,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "20": {
+  "vis": 103,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_4088998754001",
+    "in": 481.0,
+    "frames": 103,
+    "fx": {},
+    "src_len": 3.433
+   }
+  ],
+  "overlay": null
+ },
+ "21": {
+  "vis": 608,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:sprint",
+    "in": 0,
+    "frames": 608,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "22": {
+  "vis": 134,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 134,
+    "fx": {
+     "p": {
+      "kick": "THE NICKNAME",
+      "big": "CHEETAHS OF THE DEEP SEA",
+      "small": "Aguilar Soto et al., 2008 \u00b7 Journal of Animal Ecology",
+      "size": 88
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "23": {
+  "vis": 324,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:sprint",
+    "in": 0,
+    "frames": 324,
+    "fx": {
+     "p": {
+      "kick": "FAST \u00b7 BOLD \u00b7 AT HOME IN THE DARK",
+      "v": 23
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "24": {
+  "vis": 85,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p07.jpg",
+    "in": 0,
+    "frames": 85,
+    "fx": {
+     "kb": [
+      [
+       0.38,
+       0.5,
+       0.86
+      ],
+      [
+       0.62,
+       0.5,
+       0.86
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "25": {
+  "vis": 140,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p05.jpg",
+    "in": 0,
+    "frames": 140,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "26": {
+  "vis": 253,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:groups",
+    "in": 0,
+    "frames": 253,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "27": {
+  "vis": 500,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:pwfamily",
+    "in": 0,
+    "frames": 500,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "28": {
+  "vis": 318,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:calls",
+    "in": 0,
+    "frames": 318,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "29": {
+  "vis": 331,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:groups",
+    "in": 0,
+    "frames": 331,
+    "fx": {
+     "p": {
+      "big": true,
+      "sub": "related \u00b7 coordinated \u00b7 loud"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "30": {
+  "vis": 125,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p08.jpg",
+    "in": 0,
+    "frames": 125,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "31": {
+  "vis": 315,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:iceland",
+    "in": 0,
+    "frames": 315,
+    "fx": {
+     "p": {
+      "kick": "ICELAND",
+      "sub": "whale watchers kept telling the same story"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "32": {
+  "vis": 416,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:iceland",
+    "in": 0,
+    "frames": 416,
+    "fx": {
+     "p": {
+      "regions": true,
+      "kick": "ICELAND \u00b7 2007\u20132020",
+      "sub": "sightings from research boats and whale-watching tours"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "33": {
+  "vis": 333,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:iceland",
+    "in": 0,
+    "frames": 333,
+    "fx": {
+     "p": {
+      "sw": true,
+      "kick": "WHERE BOTH SPECIES MEET",
+      "sub": "especially off the south and west coasts"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "34": {
+  "vis": 313,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:stat",
+    "in": 0,
+    "frames": 313,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "35": {
+  "vis": 376,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:stat",
+    "in": 0,
+    "frames": 376,
+    "fx": {
+     "p": {
+      "fast": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "36": {
+  "vis": 377,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 377,
+    "fx": {
+     "p": {
+      "kick": "THE STUDY",
+      "big": "SELBMANN ET AL., 2022",
+      "small": "Acta Ethologica \u00b7 \u201cantagonistic\u201d encounters",
+      "size": 96
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "37": {
+  "vis": 225,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:chase",
+    "in": 0,
+    "frames": 225,
+    "fx": {
+     "p": {
+      "stage": "flee",
+      "v": 37
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "38": {
+  "vis": 106,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:natl",
+    "in": 0,
+    "frames": 106,
+    "fx": {
+     "p": {
+      "v": 38
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "39": {
+  "vis": 447,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:gib",
+    "in": 0,
+    "frames": 447,
+    "fx": {
+     "p": {
+      "tuna": true,
+      "sub": "orcas that hunt bluefin tuna"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "40": {
+  "vis": 318,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p04.jpg",
+    "in": 0,
+    "frames": 318,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "41": {
+  "vis": 241,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:gib",
+    "in": 0,
+    "frames": 241,
+    "fx": {
+     "p": {
+      "chase": true,
+      "sub": "the pilot whales went after the orcas"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "42": {
+  "vis": 180,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 180,
+    "fx": {
+     "p": {
+      "kick": "STRAIT OF GIBRALTAR",
+      "big": "EVERY ENCOUNTER",
+      "small": "the orcas were driven away",
+      "size": 110
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "43": {
+  "vis": 259,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 259,
+    "fx": {
+     "p": {
+      "kick": "THE STUDY \u00b7 2015",
+      "big": "MOBBING",
+      "small": "de Stephanis et al. \u00b7 Acta Ethologica",
+      "size": 130
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "44": {
+  "vis": 280,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_3629965805001",
+    "in": 50.0,
+    "frames": 280,
+    "fx": {},
+    "src_len": 9.333
+   }
+  ],
+  "overlay": null
+ },
+ "45": {
+  "vis": 406,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:ecotypes",
+    "in": 0,
+    "frames": 406,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "46": {
+  "vis": 410,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_4264909079001",
+    "in": 20.0,
+    "frames": 410,
+    "fx": {},
+    "src_len": 13.667
+   }
+  ],
+  "overlay": null
+ },
+ "47": {
+  "vis": 373,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_1092315332001",
+    "in": 38.0,
+    "frames": 186,
+    "fx": {},
+    "src_len": 6.2
+   },
+   {
+    "src": "G:ecotypes",
+    "in": 0,
+    "frames": 187,
+    "fx": {
+     "p": {
+      "mammal": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "48": {
+  "vis": 363,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:twins",
+    "in": 0,
+    "frames": 363,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "49": {
+  "vis": 130,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:twins",
+    "in": 0,
+    "frames": 130,
+    "fx": {
+     "p": {
+      "labels": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "50": {
+  "vis": 191,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p06.jpg",
+    "in": 0,
+    "frames": 191,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "51": {
+  "vis": 111,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:mob",
+    "in": 0,
+    "frames": 111,
+    "fx": {
+     "p": {
+      "n": 8
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "52": {
+  "vis": 498,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:mob",
+    "in": 0,
+    "frames": 498,
+    "fx": {
+     "p": {
+      "n": 16
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "53": {
+  "vis": 326,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:mob",
+    "in": 0,
+    "frames": 326,
+    "fx": {
+     "p": {
+      "leave": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "54": {
+  "vis": 159,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:mobwhale",
+    "in": 0,
+    "frames": 159,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "55": {
+  "vis": 336,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:playback",
+    "in": 0,
+    "frames": 336,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "56": {
+  "vis": 516,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:playback",
+    "in": 0,
+    "frames": 516,
+    "fx": {
+     "p": {
+      "approach": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "57": {
+  "vis": 510,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:twins",
+    "in": 0,
+    "frames": 510,
+    "fx": {
+     "p": {
+      "calls": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "58": {
+  "vis": 148,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p02.jpg",
+    "in": 0,
+    "frames": 148,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       1.0
+      ],
+      [
+       0.5,
+       0.48,
+       0.84
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "59": {
+  "vis": 131,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_4569239085001",
+    "in": 168.0,
+    "frames": 131,
+    "fx": {
+     "slow": 1.2
+    },
+    "src_len": 3.639
+   }
+  ],
+  "overlay": null
+ },
+ "60": {
+  "vis": 442,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:groups",
+    "in": 0,
+    "frames": 442,
+    "fx": {
+     "p": {
+      "vs": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "61": {
+  "vis": 587,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_6011240148001",
+    "in": 76.0,
+    "frames": 587,
+    "fx": {},
+    "src_len": 19.567
+   }
+  ],
+  "overlay": null
+ },
+ "62": {
+  "vis": 509,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:food",
+    "in": 0,
+    "frames": 509,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "63": {
+  "vis": 328,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 328,
+    "fx": {
+     "p": {
+      "kick": "ORCAS HUNTING PILOT WHALES",
+      "big": "VERY FEW RECORDS",
+      "size": 110
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "64": {
+  "vis": 551,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:ghost",
+    "in": 0,
+    "frames": 551,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "65": {
+  "vis": 180,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:quad",
+    "in": 0,
+    "frames": 180,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "66": {
+  "vis": 106,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_9668",
+    "in": 6.0,
+    "frames": 106,
+    "fx": {
+     "grade": "night"
+    },
+    "src_len": 3.533
+   }
+  ],
+  "overlay": null
+ },
+ "67": {
+  "vis": 417,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:iceland",
+    "in": 0,
+    "frames": 417,
+    "fx": {
+     "p": {
+      "snaef": true,
+      "kick": "AUGUST 2021 \u00b7 WESTERN ICELAND"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "68": {
+  "vis": 218,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:echelon",
+    "in": 0,
+    "frames": 218,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "69": {
+  "vis": 151,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:echelon",
+    "in": 0,
+    "frames": 151,
+    "fx": {
+     "p": {
+      "reveal": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "70": {
+  "vis": 370,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:echelon",
+    "in": 0,
+    "frames": 370,
+    "fx": {
+     "p": {
+      "reveal": true,
+      "slip": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "71": {
+  "vis": 194,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 194,
+    "fx": {
+     "p": {
+      "kick": "A FIRST",
+      "big": "AN ORCA CARING FOR ANOTHER SPECIES",
+      "small": "Mrusczok et al., 2023 \u00b7 Canadian Journal of Zoology",
+      "size": 70
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "72": {
+  "vis": 444,
+  "black": 30,
+  "shots": [
+   {
+    "src": "G:quad",
+    "in": 0,
+    "frames": 444,
+    "fx": {
+     "p": {
+      "q": [
+       "ADOPTION?",
+       "AN ORPHAN?",
+       "TAKEN?"
+      ],
+      "kick": "NOBODY KNOWS"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "73": {
+  "vis": 551,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:iceland",
+    "in": 0,
+    "frames": 551,
+    "fx": {
+     "p": {
+      "south": true,
+      "kick": "SUMMERS 2022 & 2023",
+      "sub": "newborn pilot whales travelling with orca groups"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "74": {
+  "vis": 368,
+  "black": 60,
+  "shots": [
+   {
+    "src": "wm_00",
+    "in": 17.5,
+    "frames": 368,
+    "fx": {},
+    "src_len": 12.267
+   }
+  ],
+  "overlay": null
+ },
+ "75": {
+  "vis": 151,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p03.jpg",
+    "in": 0,
+    "frames": 151,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "76": {
+  "vis": 374,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:harass",
+    "in": 0,
+    "frames": 374,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "77": {
+  "vis": 305,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:harass",
+    "in": 0,
+    "frames": 305,
+    "fx": {
+     "p": {
+      "bunch": true,
+      "kick": "THE SPERM WHALES BUNCH TOGETHER"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "78": {
+  "vis": 213,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:vsperm",
+    "in": 0,
+    "frames": 213,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "79": {
+  "vis": 187,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p01.jpg",
+    "in": 0,
+    "frames": 187,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "80": {
+  "vis": 170,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:lifeline",
+    "in": 0,
+    "frames": 170,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "81": {
+  "vis": 456,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:menolist",
+    "in": 0,
+    "frames": 456,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "82": {
+  "vis": 453,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:lifeline",
+    "in": 0,
+    "frames": 453,
+    "fx": {
+     "p": {
+      "extend": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "83": {
+  "vis": 360,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_3629965805001",
+    "in": 80.0,
+    "frames": 360,
+    "fx": {},
+    "src_len": 12.0
+   }
+  ],
+  "overlay": null
+ },
+ "84": {
+  "vis": 505,
+  "black": 0,
+  "shots": [
+   {
+    "src": "PH:pw_p07.jpg",
+    "in": 0,
+    "frames": 505,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "85": {
+  "vis": 342,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:twins",
+    "in": 0,
+    "frames": 342,
+    "fx": {
+     "p": {
+      "calls": true,
+      "v": 85,
+      "sub": "that kind of knowledge has to come from somewhere"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "86": {
+  "vis": 169,
+  "black": 0,
+  "shots": [
+   {
+    "src": "mk_44400",
+    "in": 1.0,
+    "frames": 169,
+    "fx": {},
+    "src_len": 5.633
+   }
+  ],
+  "overlay": null
+ },
+ "87": {
+  "vis": 279,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:tasman",
+    "in": 0,
+    "frames": 279,
+    "fx": {
+     "p": {
+      "kick": "MASS STRANDINGS"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "88": {
+  "vis": 443,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:tasman",
+    "in": 0,
+    "frames": 443,
+    "fx": {
+     "p": {
+      "fs": true,
+      "kick": "NEW ZEALAND \u00b7 FEBRUARY 2017"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "89": {
+  "vis": 602,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:tasman",
+    "in": 0,
+    "frames": 602,
+    "fx": {
+     "p": {
+      "mq": true,
+      "kick": "TASMANIA \u00b7 SEPTEMBER 2020"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "90": {
+  "vis": 441,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:slope",
+    "in": 0,
+    "frames": 441,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "91": {
+  "vis": 321,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:slope",
+    "in": 0,
+    "frames": 321,
+    "fx": {
+     "p": {
+      "follow": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "92": {
+  "vis": 187,
+  "black": 60,
+  "shots": [
+   {
+    "src": "mk_26283",
+    "in": 2.0,
+    "frames": 187,
+    "fx": {},
+    "src_len": 6.233
+   }
+  ],
+  "overlay": null
+ },
+ "93": {
+  "vis": 368,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 368,
+    "fx": {
+     "p": {
+      "kick": "IUCN RED LIST",
+      "big": "LEAST CONCERN",
+      "small": "both species of pilot whale",
+      "size": 110
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "94": {
+  "vis": 466,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:threats",
+    "in": 0,
+    "frames": 466,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "95": {
+  "vis": 205,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:natl",
+    "in": 0,
+    "frames": 205,
+    "fx": {
+     "p": {
+      "faroe": true
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "96": {
+  "vis": 213,
+  "black": 60,
+  "shots": [
+   {
+    "src": "G:pwdepth",
+    "in": 0,
+    "frames": 213,
+    "fx": {
+     "p": {
+      "q": true,
+      "kick": "STILL A MYSTERY"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "97": {
+  "vis": 288,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:chase",
+    "in": 0,
+    "frames": 288,
+    "fx": {
+     "p": {
+      "stage": "flee",
+      "v": 97,
+      "kick": "ICELAND"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "98": {
+  "vis": 278,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:groups",
+    "in": 0,
+    "frames": 278,
+    "fx": {
+     "p": {
+      "vs": true,
+      "kick": "FIRST: NUMBERS"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "99": {
+  "vis": 412,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:mobwhale",
+    "in": 0,
+    "frames": 412,
+    "fx": {
+     "p": {
+      "kick": "SECOND: ATTITUDE"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "100": {
+  "vis": 447,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:card",
+    "in": 0,
+    "frames": 447,
+    "fx": {
+     "p": {
+      "kick": "THIRD: COST",
+      "big": "HIGH RISK \u00b7 LITTLE REWARD",
+      "size": 96
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "101": {
+  "vis": 354,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:twins",
+    "in": 0,
+    "frames": 354,
+    "fx": {
+     "p": {
+      "calls": true,
+      "kick": "FOURTH: KNOWLEDGE"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "102": {
+  "vis": 278,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_6011240148001",
+    "in": 98.0,
+    "frames": 278,
+    "fx": {},
+    "src_len": 9.267
+   }
+  ],
+  "overlay": null
+ },
+ "103": {
+  "vis": 365,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p04.jpg",
+    "in": 0,
+    "frames": 365,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "104": {
+  "vis": 251,
+  "black": 0,
+  "shots": [
+   {
+    "src": "noaa_1092315332001",
+    "in": 150.0,
+    "frames": 251,
+    "fx": {},
+    "src_len": 8.367
+   }
+  ],
+  "overlay": null
+ },
+ "105": {
+  "vis": 291,
+  "black": 0,
+  "shots": [
+   {
+    "src": "G:chase",
+    "in": 0,
+    "frames": 291,
+    "fx": {
+     "p": {
+      "stage": "night"
+     }
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "106": {
+  "vis": 201,
+  "black": 60,
+  "shots": [
+   {
+    "src": "PH:pw_p02.jpg",
+    "in": 0,
+    "frames": 201,
+    "fx": {
+     "kb": [
+      [
+       0.5,
+       0.5,
+       0.82
+      ],
+      [
+       0.5,
+       0.5,
+       0.98
+      ]
+     ]
+    }
+   }
+  ],
+  "overlay": null
+ },
+ "107": {
+  "vis": 309,
+  "black": 246,
+  "shots": [
+   {
+    "src": "G:endcard",
+    "in": 0,
+    "frames": 309,
+    "fx": {
+     "p": {}
+    }
+   }
+  ],
+  "overlay": null
+ }
+}

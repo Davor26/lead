@@ -1,0 +1,754 @@
+[
+ {
+  "name": "chase",
+  "dur": 8.6333,
+  "params": {
+   "stage": "appear"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b002_chase.mp4"
+ },
+ {
+  "name": "chase",
+  "dur": 10.5667,
+  "params": {
+   "stage": "flee"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b003_chase.mp4"
+ },
+ {
+  "name": "weight",
+  "dur": 4.3667,
+  "params": {
+   "third": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b005_weight.mp4"
+ },
+ {
+  "name": "natl",
+  "dur": 7.6333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b006_natl.mp4"
+ },
+ {
+  "name": "pwtitle",
+  "dur": 5.1667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b008_pwtitle.mp4"
+ },
+ {
+  "name": "dfamily",
+  "dur": 11.5,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b010_dfamily.mp4"
+ },
+ {
+  "name": "ranges",
+  "dur": 18.4333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b011_ranges.mp4"
+ },
+ {
+  "name": "anatomy",
+  "dur": 7.3333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b012_anatomy.mp4"
+ },
+ {
+  "name": "follow",
+  "dur": 14.7333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b013_follow.mp4"
+ },
+ {
+  "name": "pwsize",
+  "dur": 12.8333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b014_pwsize.mp4"
+ },
+ {
+  "name": "pwsize",
+  "dur": 8.2333,
+  "params": {
+   "orca": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b015_pwsize.mp4"
+ },
+ {
+  "name": "pwdepth",
+  "dur": 7.5667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b018_pwdepth.mp4"
+ },
+ {
+  "name": "canary",
+  "dur": 16.7333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b019_canary.mp4"
+ },
+ {
+  "name": "sprint",
+  "dur": 20.2667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b021_sprint.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 4.4667,
+  "params": {
+   "kick": "THE NICKNAME",
+   "big": "CHEETAHS OF THE DEEP SEA",
+   "small": "Aguilar Soto et al., 2008 \u00b7 Journal of Animal Ecology",
+   "size": 88
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b022_card.mp4"
+ },
+ {
+  "name": "sprint",
+  "dur": 10.8,
+  "params": {
+   "kick": "FAST \u00b7 BOLD \u00b7 AT HOME IN THE DARK",
+   "v": 23
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b023_sprint.mp4"
+ },
+ {
+  "name": "groups",
+  "dur": 8.4333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b026_groups.mp4"
+ },
+ {
+  "name": "pwfamily",
+  "dur": 16.6667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b027_pwfamily.mp4"
+ },
+ {
+  "name": "calls",
+  "dur": 10.6,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b028_calls.mp4"
+ },
+ {
+  "name": "groups",
+  "dur": 11.0333,
+  "params": {
+   "big": true,
+   "sub": "related \u00b7 coordinated \u00b7 loud"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b029_groups.mp4"
+ },
+ {
+  "name": "iceland",
+  "dur": 10.5,
+  "params": {
+   "kick": "ICELAND",
+   "sub": "whale watchers kept telling the same story"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b031_iceland.mp4"
+ },
+ {
+  "name": "iceland",
+  "dur": 13.8667,
+  "params": {
+   "regions": true,
+   "kick": "ICELAND \u00b7 2007\u20132020",
+   "sub": "sightings from research boats and whale-watching tours"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b032_iceland.mp4"
+ },
+ {
+  "name": "iceland",
+  "dur": 11.1,
+  "params": {
+   "sw": true,
+   "kick": "WHERE BOTH SPECIES MEET",
+   "sub": "especially off the south and west coasts"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b033_iceland.mp4"
+ },
+ {
+  "name": "stat",
+  "dur": 10.4333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b034_stat.mp4"
+ },
+ {
+  "name": "stat",
+  "dur": 12.5333,
+  "params": {
+   "fast": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b035_stat.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 12.5667,
+  "params": {
+   "kick": "THE STUDY",
+   "big": "SELBMANN ET AL., 2022",
+   "small": "Acta Ethologica \u00b7 \u201cantagonistic\u201d encounters",
+   "size": 96
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b036_card.mp4"
+ },
+ {
+  "name": "chase",
+  "dur": 7.5,
+  "params": {
+   "stage": "flee",
+   "v": 37
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b037_chase.mp4"
+ },
+ {
+  "name": "natl",
+  "dur": 3.5333,
+  "params": {
+   "v": 38
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b038_natl.mp4"
+ },
+ {
+  "name": "gib",
+  "dur": 14.9,
+  "params": {
+   "tuna": true,
+   "sub": "orcas that hunt bluefin tuna"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b039_gib.mp4"
+ },
+ {
+  "name": "gib",
+  "dur": 8.0333,
+  "params": {
+   "chase": true,
+   "sub": "the pilot whales went after the orcas"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b041_gib.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 6.0,
+  "params": {
+   "kick": "STRAIT OF GIBRALTAR",
+   "big": "EVERY ENCOUNTER",
+   "small": "the orcas were driven away",
+   "size": 110
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b042_card.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 8.6333,
+  "params": {
+   "kick": "THE STUDY \u00b7 2015",
+   "big": "MOBBING",
+   "small": "de Stephanis et al. \u00b7 Acta Ethologica",
+   "size": 130
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b043_card.mp4"
+ },
+ {
+  "name": "ecotypes",
+  "dur": 13.5333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b045_ecotypes.mp4"
+ },
+ {
+  "name": "ecotypes",
+  "dur": 6.2333,
+  "params": {
+   "mammal": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b047_ecotypes.mp4"
+ },
+ {
+  "name": "twins",
+  "dur": 12.1,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b048_twins.mp4"
+ },
+ {
+  "name": "twins",
+  "dur": 4.3333,
+  "params": {
+   "labels": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b049_twins.mp4"
+ },
+ {
+  "name": "mob",
+  "dur": 3.7,
+  "params": {
+   "n": 8
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b051_mob.mp4"
+ },
+ {
+  "name": "mob",
+  "dur": 16.6,
+  "params": {
+   "n": 16
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b052_mob.mp4"
+ },
+ {
+  "name": "mob",
+  "dur": 10.8667,
+  "params": {
+   "leave": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b053_mob.mp4"
+ },
+ {
+  "name": "mobwhale",
+  "dur": 5.3,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b054_mobwhale.mp4"
+ },
+ {
+  "name": "playback",
+  "dur": 11.2,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b055_playback.mp4"
+ },
+ {
+  "name": "playback",
+  "dur": 17.2,
+  "params": {
+   "approach": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b056_playback.mp4"
+ },
+ {
+  "name": "twins",
+  "dur": 17.0,
+  "params": {
+   "calls": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b057_twins.mp4"
+ },
+ {
+  "name": "groups",
+  "dur": 14.7333,
+  "params": {
+   "vs": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b060_groups.mp4"
+ },
+ {
+  "name": "food",
+  "dur": 16.9667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b062_food.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 10.9333,
+  "params": {
+   "kick": "ORCAS HUNTING PILOT WHALES",
+   "big": "VERY FEW RECORDS",
+   "size": 110
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b063_card.mp4"
+ },
+ {
+  "name": "ghost",
+  "dur": 18.3667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b064_ghost.mp4"
+ },
+ {
+  "name": "quad",
+  "dur": 6.0,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b065_quad.mp4"
+ },
+ {
+  "name": "iceland",
+  "dur": 13.9,
+  "params": {
+   "snaef": true,
+   "kick": "AUGUST 2021 \u00b7 WESTERN ICELAND"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b067_iceland.mp4"
+ },
+ {
+  "name": "echelon",
+  "dur": 7.2667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b068_echelon.mp4"
+ },
+ {
+  "name": "echelon",
+  "dur": 5.0333,
+  "params": {
+   "reveal": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b069_echelon.mp4"
+ },
+ {
+  "name": "echelon",
+  "dur": 12.3333,
+  "params": {
+   "reveal": true,
+   "slip": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b070_echelon.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 6.4667,
+  "params": {
+   "kick": "A FIRST",
+   "big": "AN ORCA CARING FOR ANOTHER SPECIES",
+   "small": "Mrusczok et al., 2023 \u00b7 Canadian Journal of Zoology",
+   "size": 70
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b071_card.mp4"
+ },
+ {
+  "name": "quad",
+  "dur": 14.8,
+  "params": {
+   "q": [
+    "ADOPTION?",
+    "AN ORPHAN?",
+    "TAKEN?"
+   ],
+   "kick": "NOBODY KNOWS"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b072_quad.mp4"
+ },
+ {
+  "name": "iceland",
+  "dur": 18.3667,
+  "params": {
+   "south": true,
+   "kick": "SUMMERS 2022 & 2023",
+   "sub": "newborn pilot whales travelling with orca groups"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b073_iceland.mp4"
+ },
+ {
+  "name": "harass",
+  "dur": 12.4667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b076_harass.mp4"
+ },
+ {
+  "name": "harass",
+  "dur": 10.1667,
+  "params": {
+   "bunch": true,
+   "kick": "THE SPERM WHALES BUNCH TOGETHER"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b077_harass.mp4"
+ },
+ {
+  "name": "vsperm",
+  "dur": 7.1,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b078_vsperm.mp4"
+ },
+ {
+  "name": "lifeline",
+  "dur": 5.6667,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b080_lifeline.mp4"
+ },
+ {
+  "name": "menolist",
+  "dur": 15.2,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b081_menolist.mp4"
+ },
+ {
+  "name": "lifeline",
+  "dur": 15.1,
+  "params": {
+   "extend": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b082_lifeline.mp4"
+ },
+ {
+  "name": "twins",
+  "dur": 11.4,
+  "params": {
+   "calls": true,
+   "v": 85,
+   "sub": "that kind of knowledge has to come from somewhere"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b085_twins.mp4"
+ },
+ {
+  "name": "tasman",
+  "dur": 9.3,
+  "params": {
+   "kick": "MASS STRANDINGS"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b087_tasman.mp4"
+ },
+ {
+  "name": "tasman",
+  "dur": 14.7667,
+  "params": {
+   "fs": true,
+   "kick": "NEW ZEALAND \u00b7 FEBRUARY 2017"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b088_tasman.mp4"
+ },
+ {
+  "name": "tasman",
+  "dur": 20.0667,
+  "params": {
+   "mq": true,
+   "kick": "TASMANIA \u00b7 SEPTEMBER 2020"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b089_tasman.mp4"
+ },
+ {
+  "name": "slope",
+  "dur": 14.7,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b090_slope.mp4"
+ },
+ {
+  "name": "slope",
+  "dur": 10.7,
+  "params": {
+   "follow": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b091_slope.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 12.2667,
+  "params": {
+   "kick": "IUCN RED LIST",
+   "big": "LEAST CONCERN",
+   "small": "both species of pilot whale",
+   "size": 110
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b093_card.mp4"
+ },
+ {
+  "name": "threats",
+  "dur": 15.5333,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b094_threats.mp4"
+ },
+ {
+  "name": "natl",
+  "dur": 6.8333,
+  "params": {
+   "faroe": true
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b095_natl.mp4"
+ },
+ {
+  "name": "pwdepth",
+  "dur": 7.1,
+  "params": {
+   "q": true,
+   "kick": "STILL A MYSTERY"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b096_pwdepth.mp4"
+ },
+ {
+  "name": "chase",
+  "dur": 9.6,
+  "params": {
+   "stage": "flee",
+   "v": 97,
+   "kick": "ICELAND"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b097_chase.mp4"
+ },
+ {
+  "name": "groups",
+  "dur": 9.2667,
+  "params": {
+   "vs": true,
+   "kick": "FIRST: NUMBERS"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b098_groups.mp4"
+ },
+ {
+  "name": "mobwhale",
+  "dur": 13.7333,
+  "params": {
+   "kick": "SECOND: ATTITUDE"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b099_mobwhale.mp4"
+ },
+ {
+  "name": "card",
+  "dur": 14.9,
+  "params": {
+   "kick": "THIRD: COST",
+   "big": "HIGH RISK \u00b7 LITTLE REWARD",
+   "size": 96
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b100_card.mp4"
+ },
+ {
+  "name": "twins",
+  "dur": 11.8,
+  "params": {
+   "calls": true,
+   "kick": "FOURTH: KNOWLEDGE"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b101_twins.mp4"
+ },
+ {
+  "name": "chase",
+  "dur": 9.7,
+  "params": {
+   "stage": "night"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b105_chase.mp4"
+ },
+ {
+  "name": "endcard",
+  "dur": 10.3,
+  "params": {},
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/b107_endcard.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 2",
+   "title": "Not really whales"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_02.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 3",
+   "title": "The cheetahs of the deep"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_03.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 4",
+   "title": "Families that never break"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_04.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 5",
+   "title": "What the scientists saw in Iceland"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_05.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 6",
+   "title": "The chase at the gates of the Mediterranean"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_06.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 7",
+   "title": "Not all orcas are the same"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_07.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 8",
+   "title": "Mobbing"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_08.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 9",
+   "title": "Why would orcas run?"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_09.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 10",
+   "title": "The orca and the baby"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_10.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 11",
+   "title": "They even push sperm whales around"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_11.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 12",
+   "title": "The grandmothers"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_12.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 13",
+   "title": "The cost of loyalty"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_13.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 14",
+   "title": "Pilot whales and us"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_14.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "CHAPTER 15",
+   "title": "So why do orcas flee?"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_15.mp4"
+ },
+ {
+  "name": "chapter",
+  "dur": 4.5,
+  "params": {
+   "kicker": "",
+   "title": "Conclusion"
+  },
+  "out": "/home/user/lead/projects/pilotwhales/graphics/out/card_16.mp4"
+ }
+]
