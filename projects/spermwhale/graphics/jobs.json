@@ -545,7 +545,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 3",
-   "title": "The loudest animal on Earth"
+   "title": "The loudest animal on Earth (230 dB)"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_03.mp4"
  },
@@ -554,7 +554,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 4",
-   "title": "Into the abyss"
+   "title": "Hunting giant squid 2 km down"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_04.mp4"
  },
@@ -563,7 +563,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 5",
-   "title": "Sleeping in the open"
+   "title": "Why sleeping sperm whales are defenceless"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_05.mp4"
  },
@@ -572,7 +572,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 6",
-   "title": "The ship that was sunk"
+   "title": "The whale that sank a ship (Essex, 1820)"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_06.mp4"
  },
@@ -599,7 +599,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 9",
-   "title": "Four hours off California"
+   "title": "4 hours off California: what really happened"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_09.mp4"
  },
@@ -608,7 +608,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 10",
-   "title": "The lonely giants"
+   "title": "The lonely giants: why orcas avoid the bulls"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_10.mp4"
  },
@@ -617,7 +617,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 11",
-   "title": "The other side of the world"
+   "title": "Bremer Bay 2024: the orcas that gave up"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_11.mp4"
  },
@@ -626,7 +626,7 @@
   "dur": 4.5,
   "params": {
    "kicker": "CHAPTER 12",
-   "title": "Whales that talk"
+   "title": "Whales that talk (Project CETI)"
   },
   "out": "/home/user/lead/projects/spermwhale/graphics/out/card_12.mp4"
  },

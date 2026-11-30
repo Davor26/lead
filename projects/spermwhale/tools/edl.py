@@ -126,7 +126,8 @@ EDL = {
  104: [('G:endcard', 0, 1, {})],
 }
 OVERLAYS = {}
-CHAPTER_CARDS = {2: ('2', 'A head like nothing else'), 3: ('3', 'The loudest animal on Earth'), 4: ('4', 'Into the abyss'), 5: ('5', 'Sleeping in the open'),
- 6: ('6', 'The ship that was sunk'), 7: ('7', 'A society of mothers'), 8: ('8', 'The flower formation'), 9: ('9', 'Four hours off California'),
- 10: ('10', 'The lonely giants'), 11: ('11', 'The other side of the world'), 12: ('12', 'Whales that talk'), 13: ('13', 'The real hunter of sperm whales'),
+CHAPTER_CARDS = {2: ('2', 'A head like nothing else'), 3: ('3', 'The loudest animal on Earth (230 dB)'), 4: ('4', 'Hunting giant squid 2 km down'),
+ 5: ('5', 'Why sleeping sperm whales are defenceless'), 6: ('6', 'The whale that sank a ship (Essex, 1820)'), 7: ('7', 'A society of mothers'),
+ 8: ('8', 'The flower formation'), 9: ('9', '4 hours off California: what really happened'), 10: ('10', 'The lonely giants: why orcas avoid the bulls'),
+ 11: ('11', 'Bremer Bay 2024: the orcas that gave up'), 12: ('12', 'Whales that talk (Project CETI)'), 13: ('13', 'The real hunter of sperm whales'),
  14: ('14', 'So why do orcas hesitate?'), 15: ('', 'Conclusion')}

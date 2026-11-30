@@ -25,7 +25,7 @@ G.chapter = { render(t, D, p) {
   const k = eo(t, 0.2, 1.2);
   let s = txt(W / 2, 430, p.kicker, { size: 30, weight: 700, fill: C.ice, ls: 12, opacity: eo(t, 0.1, 0.9) });
   s += `<rect x="${W / 2 - 60 * k}" y="462" width="${120 * k}" height="3" fill="${C.ice}"/>`;
-  s += `<g opacity="${k}">` + txt(W / 2, 600 + (1 - k) * 20, p.title, { size: p.title.length > 22 ? 84 : 104, weight: 800, ls: 2 }) + '</g>';
+  s += `<g opacity="${k}">` + txt(W / 2, 600 + (1 - k) * 20, p.title, { size: p.title.length > 34 ? 64 : p.title.length > 22 ? 80 : 104, weight: 800, ls: 2 }) + '</g>';
   return bg(t) + `<g opacity="${envelope(t, D, 0.4, 0.5)}">${s}</g>`;
 }};
 
